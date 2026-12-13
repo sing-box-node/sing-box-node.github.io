@@ -208,17 +208,33 @@ IP-CIDR,8.8.8.8/32,DIRECT</pre></div></li></ul><h3>3.2 耗电控制技巧</h3><u
 <div class="clearfix"></div>
 <div class="col-md-12 mt-5">
         <p>上一个：<a href="/free-nodes/free-node-subscribe-links-2026-12-5.htm">「12月5日」最高速度18.8M/S，2026年Singbox Node每天更新免费机场订阅节点链接</a></p>
+        <p>下一个：<a href="/free-nodes/free-node-subscribe-links-2026-12-7.htm">「12月7日」最高速度18.9M/S，2026年Singbox Node每天更新免费机场订阅节点链接</a></p>
     </div>
 <h4>FAQ</h4>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>VMess AEAD 加密如何保证数据安全？</h5></div>
+    <div class="panel-heading"><h5>PassWall2 如何实现按域名分流？</h5></div>
     <div class="panel-body">
-        AEAD 加密防止数据篡改、重放攻击和流量特征泄露。在高封锁环境下使用，可保证节点长期可用，提升数据安全和连接稳定性，同时降低被检测风险。<hr />    </div>
+        PassWall2 可通过域名规则匹配请求，将流量分流至指定节点。结合策略组和自动测速，可让不同网站走不同节点，实现加速和优化访问速度的效果。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>Clash 如何通过命令行管理配置？</h5></div>
     <div class="panel-body">
         Clash 内置命令行接口，可用于启动、停止、切换配置或查看日志。通过命令行运行 `clash -f config.yaml` 可加载指定配置文件，适合服务器或无人值守场景。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>Nekobox 是否支持多配置文件切换？</h5></div>
+    <div class="panel-body">
+        支持。Nekobox 允许用户创建多个配置文件并快速切换，适合在不同网络环境下使用不同规则。例如家用网络与移动数据可使用独立的配置方案。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>Nekoray 的配置文件在哪里保存？</h5></div>
+    <div class="panel-body">
+        Nekoray 的配置文件默认保存在程序目录下的 `config.json` 中。用户可手动备份此文件以迁移配置，也可使用导入导出功能在不同设备间同步节点数据。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>SSR 的协议插件如何增强连接稳定性？</h5></div>
+    <div class="panel-body">
+        SSR 的协议插件可以增加流量的伪装特性，模拟常见协议或浏览器行为，从而降低被识别和封锁的风险。这对不稳定网络或高封锁环境尤其有帮助。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>Hiddify Next 订阅更新后节点消失，如何恢复？</h5></div>
@@ -231,34 +247,19 @@ IP-CIDR,8.8.8.8/32,DIRECT</pre></div></li></ul><h3>3.2 耗电控制技巧</h3><u
         Clash 支持定期测速节点延迟和丢包率，将节点状态显示在客户端。结合策略组，可以自动选择健康节点进行访问，避免访问高延迟或失效节点，提高网络稳定性和效率。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Hiddify Next 如何设置用户带宽与流量配额？</h5></div>
-    <div class="panel-body">
-        管理员可为每个用户单独设置带宽和流量上限。超出限制时，可自动降速或阻止访问，确保服务器资源合理分配，避免单用户占用过多带宽，提高整体网络公平性和效率。<hr />    </div>
-</div>
-<div class="panel panel-default">
     <div class="panel-heading"><h5>Trojan TLS 伪装如何降低被封锁风险？</h5></div>
     <div class="panel-body">
         通过选择真实可访问的域名并安装有效证书，Trojan 流量可完全模拟 HTTPS 请求。这样可隐藏流量特征，降低被封锁和 DPI 检测的可能性，保证节点长期可用。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Nekoray 的配置文件在哪里保存？</h5></div>
+    <div class="panel-heading"><h5>Hiddify Next 如何设置用户带宽与流量配额？</h5></div>
     <div class="panel-body">
-        Nekoray 的配置文件默认保存在程序目录下的 `config.json` 中。用户可手动备份此文件以迁移配置，也可使用导入导出功能在不同设备间同步节点数据。<hr />    </div>
+        管理员可为每个用户单独设置带宽和流量上限。超出限制时，可自动降速或阻止访问，确保服务器资源合理分配，避免单用户占用过多带宽，提高整体网络公平性和效率。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>PassWall2 如何实现按域名分流？</h5></div>
+    <div class="panel-heading"><h5>VMess AEAD 加密如何保证数据安全？</h5></div>
     <div class="panel-body">
-        PassWall2 可通过域名规则匹配请求，将流量分流至指定节点。结合策略组和自动测速，可让不同网站走不同节点，实现加速和优化访问速度的效果。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Nekobox 是否支持多配置文件切换？</h5></div>
-    <div class="panel-body">
-        支持。Nekobox 允许用户创建多个配置文件并快速切换，适合在不同网络环境下使用不同规则。例如家用网络与移动数据可使用独立的配置方案。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>SSR 的协议插件如何增强连接稳定性？</h5></div>
-    <div class="panel-body">
-        SSR 的协议插件可以增加流量的伪装特性，模拟常见协议或浏览器行为，从而降低被识别和封锁的风险。这对不稳定网络或高封锁环境尤其有帮助。    </div>
+        AEAD 加密防止数据篡改、重放攻击和流量特征泄露。在高封锁环境下使用，可保证节点长期可用，提升数据安全和连接稳定性，同时降低被检测风险。    </div>
 </div>
 <div class="panel panel-default mt-5">
     <div class="panel-heading">
@@ -306,16 +307,16 @@ IP-CIDR,8.8.8.8/32,DIRECT</pre></div></li></ul><h3>3.2 耗电控制技巧</h3><u
     </div>
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
+                        <li class="py-2"><a href="/free-nodes/2026-11-8-free-subscribe-node.htm" title="「11月8日」最高速度19.8M/S，2026年Singbox Node每天更新免费机场订阅节点链接">「11月8日」最高速度19.8M/S，2026年Singbox Node每天更新免费机场订阅节点链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-high-speed-nodes-2026-12-13.htm" title="「12月13日」最高速度21.8M/S，2026年Singbox Node每天更新免费机场订阅节点链接">「12月13日」最高速度21.8M/S，2026年Singbox Node每天更新免费机场订阅节点链接</a><hr /></li>
                         <li class="py-2"><a href="/free-nodes/free-node-subscribe-links-2026-11-19.htm" title="「11月19日」最高速度19.7M/S，2026年Singbox Node每天更新免费机场订阅节点链接">「11月19日」最高速度19.7M/S，2026年Singbox Node每天更新免费机场订阅节点链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-28-node-share.htm" title="「11月28日」最高速度18.9M/S，2026年Singbox Node每天更新免费机场订阅节点链接">「11月28日」最高速度18.9M/S，2026年Singbox Node每天更新免费机场订阅节点链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-20-free-subscribe-node.htm" title="「11月20日」最高速度19.4M/S，2026年Singbox Node每天更新免费机场订阅节点链接">「11月20日」最高速度19.4M/S，2026年Singbox Node每天更新免费机场订阅节点链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-26-free-node-subscribe.htm" title="「11月26日」最高速度21.7M/S，2026年Singbox Node每天更新免费机场订阅节点链接">「11月26日」最高速度21.7M/S，2026年Singbox Node每天更新免费机场订阅节点链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-high-speed-nodes-2026-11-25.htm" title="「11月25日」最高速度19.1M/S，2026年Singbox Node每天更新免费机场订阅节点链接">「11月25日」最高速度19.1M/S，2026年Singbox Node每天更新免费机场订阅节点链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-node-subscribe-links-2026-12-5.htm" title="「12月5日」最高速度18.8M/S，2026年Singbox Node每天更新免费机场订阅节点链接">「12月5日」最高速度18.8M/S，2026年Singbox Node每天更新免费机场订阅节点链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-high-speed-nodes-2026-12-1.htm" title="「12月1日」最高速度21.7M/S，2026年Singbox Node每天更新免费机场订阅节点链接">「12月1日」最高速度21.7M/S，2026年Singbox Node每天更新免费机场订阅节点链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-high-speed-nodes-2026-11-5.htm" title="「11月5日」最高速度19.3M/S，2025年Singbox Node每天更新免费机场订阅节点链接">「11月5日」最高速度19.3M/S，2025年Singbox Node每天更新免费机场订阅节点链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-high-speed-nodes-2026-12-9.htm" title="「12月9日」最高速度19.4M/S，2026年Singbox Node每天更新免费机场订阅节点链接">「12月9日」最高速度19.4M/S，2026年Singbox Node每天更新免费机场订阅节点链接</a><hr /></li>
                         <li class="py-2"><a href="/free-nodes/free-node-subscribe-links-2026-11-11.htm" title="「11月11日」最高速度18.1M/S，2026年Singbox Node每天更新免费机场订阅节点链接">「11月11日」最高速度18.1M/S，2026年Singbox Node每天更新免费机场订阅节点链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-high-speed-nodes-2026-11-27.htm" title="「11月27日」最高速度22M/S，2026年Singbox Node每天更新免费机场订阅节点链接">「11月27日」最高速度22M/S，2026年Singbox Node每天更新免费机场订阅节点链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-10-node-share.htm" title="「11月10日」最高速度23M/S，2026年Singbox Node每天更新免费机场订阅节点链接">「11月10日」最高速度23M/S，2026年Singbox Node每天更新免费机场订阅节点链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-12-node-share.htm" title="「11月12日」最高速度19M/S，2026年Singbox Node每天更新免费机场订阅节点链接">「11月12日」最高速度19M/S，2026年Singbox Node每天更新免费机场订阅节点链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-node-subscribe-links-2026-12-5.htm" title="「12月5日」最高速度18.8M/S，2026年Singbox Node每天更新免费机场订阅节点链接">「12月5日」最高速度18.8M/S，2026年Singbox Node每天更新免费机场订阅节点链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-12-8-free-subscribe-node.htm" title="「12月8日」最高速度19.3M/S，2026年Singbox Node每天更新免费机场订阅节点链接">「12月8日」最高速度19.3M/S，2026年Singbox Node每天更新免费机场订阅节点链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-11-15.htm" title="「11月15日」最高速度22.6M/S，2026年Singbox Node每天更新免费机场订阅节点链接">「11月15日」最高速度22.6M/S，2026年Singbox Node每天更新免费机场订阅节点链接</a><hr /></li>
                     </ul>
     </div>
 </div>
@@ -327,7 +328,7 @@ IP-CIDR,8.8.8.8/32,DIRECT</pre></div></li></ul><h3>3.2 耗电控制技巧</h3><u
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
                         <li class="py-2">
-                <h4><span class="badge" style="float: right;">6</span> <a href="/date/2026-12/" title="2026-12 归档">2026-12</a></h4>
+                <h4><span class="badge" style="float: right;">13</span> <a href="/date/2026-12/" title="2026-12 归档">2026-12</a></h4>
             </li>
                         <li class="py-2">
                 <h4><span class="badge" style="float: right;">25</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
